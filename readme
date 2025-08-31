@@ -1,0 +1,99 @@
+# 🌎 Consulta CEP + Previsão do Tempo  
+
+Projeto web que permite consultar informações de endereço a partir de um **CEP brasileiro** e, em seguida, exibe a **previsão do tempo atual** e para os próximos 5 dias da localidade correspondente.  
+
+---
+
+## 🚀 Funcionalidades  
+
+- 🔎 Consulta de endereço pelo **CEP** via [ViaCEP API](https://viacep.com.br/).  
+- 📍 Identificação automática da **cidade e estado**.  
+- 🌤️ Exibição do clima atual com:  
+  - Data  
+  - Temperatura  
+  - Condição do tempo  
+  - Umidade  
+  - Sensação térmica  
+  - Velocidade do vento  
+- 📅 Previsão estendida de até **5 dias**.  
+- 📱 Interface **responsiva** para desktop, tablet e celular.  
+- ℹ️ Painel com informações do projeto (abrir/fechar).  
+- ⚠️ Alerts de erro caso o CEP seja inválido ou haja falha de conexão.  
+
+---
+
+## 🛠️ Tecnologias Utilizadas  
+
+- **HTML5**  
+- **CSS3** (responsivo com flexbox e grid)  
+- **JavaScript (jQuery)**  
+- **APIs externas**:  
+  - [ViaCEP](https://viacep.com.br/)  
+  - [ClimaTempo API](https://advisor.climatempo.com.br/)  
+
+---
+
+## 📂 Estrutura de Arquivos  
+
+📁 projeto-cep-previsao
+├── index.html # Estrutura do app
+├── style.css # Estilos e responsividade
+├── script.js # Lógica de consumo das APIs
+└── README.md # Documentação do projeto
+
+
+---
+
+## 📸 Demonstração  
+
+### Tela principal  
+- Campo de pesquisa de CEP  
+- Botão de busca com ícone  
+
+### Após busca bem-sucedida  
+- Cidade e estado exibidos  
+- Card com previsão do **dia atual**  
+- Cards com previsão da **semana**  
+
+### Mobile  
+- Cards se empilham em coluna para melhor leitura.  
+- Painel de informações ocupa a tela com rolagem vertical.  
+
+*(Adicione aqui imagens ou GIFs do seu projeto, se quiser mostrar exemplos 😉)*  
+
+---
+
+## 📱 Responsividade  
+
+- 💻 **Desktop:** cards lado a lado, painel centralizado.  
+- 📱 **Tablet (≤768px):** campo de busca maior, painel ocupa altura quase total.  
+- 📱 **Celular (≤576px):** cards da semana empilhados em lista, características do tempo ficam em bloco único.  
+
+---
+
+## ⚡ Como Usar  
+
+1. Clone este repositório ou baixe os arquivos.  
+   ```bash
+   git clone https://github.com/seu-usuario/projeto-cep-previsao.git
+
+2. Abra o arquivo index.html em seu navegador.
+3. Digite um CEP válido e clique na lupa 🔍.
+4. Veja o endereço e a previsão do tempo.
+
+📌 Observações
+
+É necessário um token válido da API ClimaTempo
+ para funcionamento completo.
+
+No arquivo script.js, substitua o valor do token (c1cdba8979fd4fb41bf76d03b1d04eb9) pelo seu:
+
+let url = "https://apiadvisor.climatempo.com.br/api/v1/locale/city?name="+cidade+"&state="+uf+"&token=SEU_TOKEN_AQUI";
+
+👩‍💻 Autoria
+
+Projeto desenvolvido por Alessandra ✨ como estudo de APIs, responsividade e integração de dados em tempo real.
+
+
+
+

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Consulta CEP + Previsão</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  
+  <form class="form-cep">
+    <input class="input-cep" name="input-cep" type="text" maxlength="8" placeholder="CEP" autofocus/>
+    <button class="btn btn-dark btn-form-cep" type="submit">
+      <span class="sr-only">Pesquisar</span>
+      <i class="fas fa-search"></i>
+    </button>
+  </form>
+
+  <div class="previsao">
+    <p class="localidade">
+      <span class="localidade-cidade"></span> /
+      <span class="localidade-uf"></span>
+    </p>
+    <div class="card-tempo">
+      <p class="card-tempo-hoje"></p>
+      <div class="card-tempo-bloco">
+        <p class="card-tempo-temperatura">
+          <span class="card-tempo-temperatura-temp"></span>
+        </p>
+        <p class="card-tempo-condicao"></p>
+      </div>
+      <div class="card-tempo-caracteristicas">
+        <p class="card-tempo-caracteristica">
+          <span class="card-tempo-caracteristica-label">Umidade: </span>
+          <span class="card-tempo-caracteristicas-umidade-valor"></span>
+        </p>
+        <p class="card-tempo-caracteristica">
+          <span class="card-tempo-caracteristica-label">Sensação: </span>
+          <span class="card-tempo-caracteristicas-sensacao-valor"></span>
+        </p>
+        <p class="card-tempo-caracteristica">
+          <span class="card-tempo-caracteristica-label">Vento: </span>
+          <span class="card-tempo-caracteristicas-vento-valor"></span>
+        </p>
+      </div>
+    </div>
+
+    <div class="card-tempo-semana">
+      <div class="card-tempo-semana-dia semana-dia-1">
+        <p class="card-tempo-semana-dia-data"></p>
+        <div class="card-tempo-semana-temp-max">
+          <span class="sr-only">Máximo:</span>
+          <span class="card-tempo-semana-temp-max-val"></span>º
+        </div>
+        <div class="card-tempo-semana-temp-min">
+          <span class="sr-only">Mínimo:</span>
+          <span class="card-tempo-semana-temp-min-val"></span>º
+        </div>
+      </div>
+      <div class="card-tempo-semana-dia semana-dia-2">
+        <p class="card-tempo-semana-dia-data"></p>
+        <div class="card-tempo-semana-temp-max">
+          <span class="sr-only">Máximo:</span>
+          <span class="card-tempo-semana-temp-max-val"></span>º
+        </div>
+        <div class="card-tempo-semana-temp-min">
+          <span class="sr-only">Mínimo:</span>
+          <span class="card-tempo-semana-temp-min-val"></span>º
+        </div>
+      </div>
+      <div class="card-tempo-semana-dia semana-dia-3">
+        <p class="card-tempo-semana-dia-data"></p>
+        <div class="card-tempo-semana-temp-max">
+          <span class="sr-only">Máximo:</span>
+          <span class="card-tempo-semana-temp-max-val"></span>º
+        </div>
+        <div class="card-tempo-semana-temp-min">
+          <span class="sr-only">Mínimo:</span>
+          <span class="card-tempo-semana-temp-min-val"></span>º
+        </div>
+      </div>
+      <div class="card-tempo-semana-dia semana-dia-4">
+        <p class="card-tempo-semana-dia-data"></p>
+        <div class="card-tempo-semana-temp-max">
+          <span class="sr-only">Máximo:</span>
+          <span class="card-tempo-semana-temp-max-val"></span>º
+        </div>
+        <div class="card-tempo-semana-temp-min">
+          <span class="sr-only">Mínimo:</span>
+          <span class="card-tempo-semana-temp-min-val"></span>º
+        </div>
+      </div>
+      <div class="card-tempo-semana-dia semana-dia-5">
+        <p class="card-tempo-semana-dia-data"></p>
+        <div class="card-tempo-semana-temp-max">
+          <span class="sr-only">Máximo:</span>
+          <span class="card-tempo-semana-temp-max-val"></span>º
+        </div>
+        <div class="card-tempo-semana-temp-min">
+          <span class="sr-only">Mínimo:</span>
+          <span class="card-tempo-semana-temp-min-val"></span>º
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="waiting"></div>
+  <div class="alert alert-erro-consulta">
+    Alguma coisa deu errada. O CEP está correto? Se sim, o problema é interno.
+  </div>
+  <div class="alert alert-cep-nao-encontrado">
+    Poxa, não encontramos o seu CEP. Ele está correto?
+  </div>
+
+  <div class="informacoes-projeto">
+    <div class="informacoes-painel">
+      <h2 class="informacoes-painel-titulo">Informações do Projeto</h2>
+      <p class="informacoes-painel-descricao">Projeto criado para estudo sobre API.</p>
+    </div>
+    <button class="informacoes-btn"><i class="fas fa-info"></i></button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
